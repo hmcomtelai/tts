@@ -1,0 +1,7 @@
+ollama>=0.3.0
+rich>=13.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
+langdetect>=1.0.9
+textblob>=0.17.1
